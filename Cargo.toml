@@ -1,0 +1,7 @@
+[workspace]
+
+members = [
+    "erdos",
+    "python",
+    "examples",
+]
